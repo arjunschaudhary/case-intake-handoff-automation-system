@@ -73,6 +73,10 @@ Handoff_Control sheet:
 
 ---
 
+## Import the example
+
+Import the inactive n8n workflow from `workflow-export/`. Select your own test spreadsheet and Google Sheets credentials in each Sheets node, then reselect the intake or handoff tab as appropriate. Run with fictional records before enabling the schedule.
+
 ## Screenshots
 
 ### Workflow Overview

@@ -98,17 +98,13 @@
       "parameters": {
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1917608766,
-          "mode": "list",
-          "cachedResultName": "Incoming_Cases",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1917608766"
+          "mode": "name",
+          "value": "Incoming_Cases"
         },
         "options": {}
       },
@@ -119,13 +115,7 @@
         0
       ],
       "id": "73aba699-a13f-4865-8e5d-d7385633d7c5",
-      "name": "Read Incoming Cases",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Read Incoming Cases"
     },
     {
       "parameters": {
@@ -165,17 +155,13 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1793720369,
-          "mode": "list",
-          "cachedResultName": "Handoff_Control",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1793720369"
+          "mode": "name",
+          "value": "Handoff_Control"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -328,13 +314,7 @@
         64
       ],
       "id": "fa7186f5-3f5a-4317-85e2-361048269384",
-      "name": "Save Review Handoff",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Save Review Handoff"
     },
     {
       "parameters": {
@@ -475,17 +455,13 @@
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1793720369,
-          "mode": "list",
-          "cachedResultName": "Handoff_Control",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1793720369"
+          "mode": "name",
+          "value": "Handoff_Control"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -638,13 +614,7 @@
         240
       ],
       "id": "0d473dc3-28da-479f-88c6-29683b576100",
-      "name": "Save Incomplete Handoff",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Save Incomplete Handoff"
     },
     {
       "parameters": {
@@ -685,17 +655,13 @@
         "operation": "update",
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1917608766,
-          "mode": "list",
-          "cachedResultName": "Incoming_Cases",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1917608766"
+          "mode": "name",
+          "value": "Incoming_Cases"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -795,30 +761,20 @@
         -176
       ],
       "id": "53e1fba0-a3ce-40eb-b6b0-ba8c02224da4",
-      "name": "Update Ready Case Status",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Update Ready Case Status"
     },
     {
       "parameters": {
         "operation": "update",
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1917608766,
-          "mode": "list",
-          "cachedResultName": "Incoming_Cases",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1917608766"
+          "mode": "name",
+          "value": "Incoming_Cases"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -918,30 +874,20 @@
         64
       ],
       "id": "d68a9d71-af4f-4707-9a13-1484ab184fad",
-      "name": "Update Review Case Status",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Update Review Case Status"
     },
     {
       "parameters": {
         "operation": "update",
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1917608766,
-          "mode": "list",
-          "cachedResultName": "Incoming_Cases",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1917608766"
+          "mode": "name",
+          "value": "Incoming_Cases"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -1041,30 +987,20 @@
         240
       ],
       "id": "70642657-268d-4a71-b8dc-2f6a8a8020f7",
-      "name": "Update Incomplete Case Status",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Update Incomplete Case Status"
     },
     {
       "parameters": {
         "operation": "append",
         "documentId": {
           "__rl": true,
-          "value": "1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g",
-          "mode": "list",
-          "cachedResultName": "Internal Handoff & Task Control Workflow.",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit?usp=drivesdk"
+          "mode": "id",
+          "value": "REPLACE_WITH_YOUR_TEST_SHEET_ID"
         },
         "sheetName": {
           "__rl": true,
-          "value": 1793720369,
-          "mode": "list",
-          "cachedResultName": "Handoff_Control",
-          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1GrxLWamF_tdQs9tMMQBCRj0YQ_nwRsRJpwPywgCTn5g/edit#gid=1793720369"
+          "mode": "name",
+          "value": "Handoff_Control"
         },
         "columns": {
           "mappingMode": "defineBelow",
@@ -1217,13 +1153,7 @@
         -176
       ],
       "id": "23737913-c4ea-4d7b-a2c6-5d1a1d984850",
-      "name": "Save Ready Handoff",
-      "credentials": {
-        "googleSheetsOAuth2Api": {
-          "id": "Nw1hP4VILgn3a3t9",
-          "name": "Google Sheets OAuth2 API"
-        }
-      }
+      "name": "Save Ready Handoff"
     }
   ],
   "pinData": {},
@@ -1402,11 +1332,5 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "7f5ad104-0b14-470d-9ba5-fd4a23d37bf8",
-  "meta": {
-    "templateCredsSetupCompleted": true,
-    "instanceId": "379be1386c3b79ce14d30b22a98f8c56d8561975a4a848b9314e17a657a23b9f"
-  },
-  "id": "sABeudnx6kIoOX40",
   "tags": []
 }
