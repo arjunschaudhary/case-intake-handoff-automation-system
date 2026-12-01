@@ -1,0 +1,6 @@
+Case ID,Client Name,Company Name,Service Type,Priority,Readiness Status,Assigned Owner,Task Status,Created Date,Due Date,Escalation Flag,Notes / Summary
+CASE-101,Asha Verma,Fictional Foods Pvt Ltd,Automation Workflow,Urgent,Ready,Automation Team,Assigned,2026-12-01,2026-12-02,No,Needs onboarding automation
+CASE-102,Rohan Mehta,Fictional Retail Ltd,Lead Management,High,Ready,Sales Ops Team,Assigned,2026-12-01,2026-12-03,No,Lead follow-up
+CASE-103,Priya Nair,Fictional Health Ltd,Client Onboarding,High,Review Needed,Ops Manager,Assigned,2026-12-01,2026-12-03,No,Pricing unclear
+CASE-104,Kabir Shah,Fictional Logistics Ltd,Website Setup,Low,Incomplete,Onboarding Team,Waiting on Clarification,2026-12-01,2026-12-04,No,Missing brand assets
+CASE-106,Vikram Singh,Fictional Solar Ltd,Unknown Service,Urgent,Ready,Ops Manager,Assigned,2026-12-01,2026-12-02,No,Unknown service type

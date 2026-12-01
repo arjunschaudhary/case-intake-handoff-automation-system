@@ -1,0 +1,7 @@
+client_name,service_type,company_name,priority,readiness_status,notes_summary,processing_status,case_id
+Asha Verma,Automation Workflow,Fictional Foods Pvt Ltd,Urgent,Ready,Needs onboarding automation,New,CASE-101
+Rohan Mehta,Lead Management,Fictional Retail Ltd,High,Ready,Lead follow-up,New,CASE-102
+Priya Nair,Client Onboarding,Fictional Health Ltd,High,Review Needed,Pricing unclear,New,CASE-103
+Kabir Shah,Website Setup,Fictional Logistics Ltd,Low,Incomplete,Missing brand assets,New,CASE-104
+Anita Rao,Data Analysis,Fictional Edu Ltd,High,Ready,Already processed,Processed,CASE-105
+Vikram Singh,Unknown Service,Fictional Solar Ltd,Urgent,Ready,Unknown service type,New,CASE-106
